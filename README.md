@@ -2,6 +2,12 @@
 
 支持连续对话、真实地图数据与个性化行程编排的旅行规划应用。本副本在原有 Grounded Planning 上增加了持久化 Agent Harness：模型选择工具，Harness 负责权限、预算、事件、取消、恢复和最终校验。
 
+下面是 2026-12-17 在浏览器中实际发起杭州两日游规划的录屏，约 3 倍速播放。任务完成后生成了行程卡片；本次知识库不可用，界面如实显示降级，天气和价格没有被编造。
+
+[观看完整旅行规划录屏（MP4）](docs/assets/trip-planning-run.mp4)
+
+[![旅行规划运行录屏预览](docs/assets/trip-planning-preview.gif)](docs/assets/trip-planning-run.mp4)
+
 下图根据一次真实服务评测的 `product_eval` 报告生成，展示 2026-11-24 的运行结果。150 条项目任务全部完成，最终通过 140 条。它是评测结果图，不是前端实时运行截图；图片可通过 [绘图脚本](docs/evals/render_product_result.py)和对应的本地 `report.json` 复现。
 
 ![Agent Harness 真实服务评测运行结果](docs/assets/agent-product-evaluation.png)
