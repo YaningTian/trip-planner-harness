@@ -1,0 +1,15 @@
+{
+  "version": "2026-10-25-v1",
+  "generator": "backend/evals/build_gold.py",
+  "artifact_path": "/disk/yaningtian/trip-planner/evals/gold/rag_gold.jsonl",
+  "sha256": "63e778f3db874e49d21789185fcb002d002563a8eb9f7cc4ab7ad6402e9ff571",
+  "total": 240,
+  "categories": {
+    "guide": 80,
+    "entity": 40,
+    "live": 30,
+    "no_answer": 30,
+    "multi_guide": 60
+  },
+  "notes": "The repository stores the deterministic generator and this manifest. The generated JSONL remains under /disk with the evaluation artifacts."
+}

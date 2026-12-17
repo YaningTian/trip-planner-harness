@@ -1,0 +1,29 @@
+# Project-wide local and generated files
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+backend/.venv/
+backend/venv/
+backend/data/
+backend/flyai/node_modules/
+backend/knowledge/
+frontend/node_modules/
+frontend/dist/
+# Large RAG/evaluation artifacts must stay under /disk and never enter Git.
+/datasets/
+/models/
+/qdrant/
+/cache/
+backend/evals/runs/
+backend/evals/checkpoints/
+backend/evals/reports/
+backend/evals/logs/
+*.sqlite
+*.sqlite3
+.DS_Store
+*.log

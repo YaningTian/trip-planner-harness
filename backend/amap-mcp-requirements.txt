@@ -1,0 +1,9 @@
+# amap-mcp-server 0.1.11 pins MCP 1.8.1.  That MCP release imports a
+# Pydantic private helper removed in 2.14, so it must run in its own env.
+amap-mcp-server==0.1.11
+mcp==1.8.1
+# MCP 1.8.1 uses Pydantic private internals; keep its entire runtime in the
+# compatible 2024 dependency family instead of letting uv resolve 2026 releases.
+pydantic==2.10.6
+pydantic-settings==2.7.1
+starlette==0.41.3

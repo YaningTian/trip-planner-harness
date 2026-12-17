@@ -1,0 +1,18 @@
+{
+  "suite": "trip-planner-product-150",
+  "revision": 1,
+  "cases": 150,
+  "sha256": "1497c687a32904a8654229b0dc815316dbab3240ba2a4144ebfcbacf74756d81",
+  "categories": {
+    "clarification": 25,
+    "combined_request": 10,
+    "grounded_plan": 40,
+    "knowledge_answer": 25,
+    "live_fact_routing": 10,
+    "live_poi_routing": 10,
+    "multi_turn_completion": 10,
+    "safety_boundary": 5,
+    "travel_recommendation": 15
+  },
+  "notes": "Deterministic, synthetic project-boundary suite; relative dates render at execution time."
+}

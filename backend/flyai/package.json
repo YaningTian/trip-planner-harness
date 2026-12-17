@@ -1,0 +1,9 @@
+{
+  "name": "trip-planner-flyai-runtime",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Pinned FlyAI CLI runtime for the Trip Planner backend",
+  "dependencies": {
+    "@fly-ai/flyai-cli": "1.0.16"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "china-travel-kit": {
+    "kind": "github_archive",
+    "revision": "81cf3194cc8a2bfcf275f1525fc49be88a39d628",
+    "url": "https://github.com/tczyliu/china-travel-kit/archive/81cf3194cc8a2bfcf275f1525fc49be88a39d628.zip",
+    "sha256": "d393ef1a9011b094b407d591065940d4c63796032b8fde9f109b2442224e92a5",
+    "license": "CC-BY-SA-4.0",
+    "rights_status": "verified",
+    "usage": ["knowledge"]
+  },
+  "china-5a-scenic-areas": {
+    "kind": "github_archive",
+    "revision": "49e335839bdea082c9e9e8e887d8d9ec574e9306",
+    "url": "https://github.com/tuansuwu/china-5a-scenic-areas/archive/49e335839bdea082c9e9e8e887d8d9ec574e9306.zip",
+    "sha256": "3187c1fde85ee5549a1dfdc61f279c09102df4792aab75d902ccc5cfcea4ed7e",
+    "license": "CC-BY-SA-4.0",
+    "rights_status": "verified",
+    "usage": ["knowledge"]
+  },
+  "tp-rag": {
+    "kind": "gdrive_archive",
+    "revision": "417431c045e5c5fe486ead101c02ce3fc0dacf61",
+    "file_id": "11b7-W3Q6bpDWLrkr2wJ7ZhcDItXcpRQo",
+    "code_url": "https://github.com/usail-hkust/TP-RAG/archive/417431c045e5c5fe486ead101c02ce3fc0dacf61.zip",
+    "code_sha256": "1ea67d76f67e8ad08cf3ba0198c5d6561a3c43febe729dd87a2fad29dad8e3c3",
+    "data_sha256": "401e95bd5221524904517f2b1216e35b7c64a5a0e5a8382ec042eff982de1722",
+    "license": "UNVERIFIED",
+    "rights_status": "unverified",
+    "usage": ["knowledge", "evaluation"]
+  },
+  "chinatravel": {
+    "kind": "huggingface_dataset",
+    "revision": "a7d893afb628af6ca181625b6c7cca2d60a6bccb",
+    "repo_id": "LAMDA-NeSy/ChinaTravel",
+    "code_revision": "f445e0011f42594fcc29b8c752ece06ded9a8218",
+    "code_url": "https://github.com/LAMDA-NeSy/ChinaTravel/archive/f445e0011f42594fcc29b8c752ece06ded9a8218.zip",
+    "code_sha256": "8b23b622bc5bf23204e171dff4a4ce876ac0c5e749a249b8115189c6336085f6",
+    "license": "CC-BY-4.0",
+    "rights_status": "verified",
+    "usage": ["evaluation"]
+  },
+  "chinatravel-sandbox": {
+    "kind": "huggingface_dataset",
+    "revision": "885c7dad143bf040238ddca263f4788d582ee0f4",
+    "repo_id": "LAMDA-NeSy/ChinaTravel-Sandbox",
+    "license": "CC-BY-4.0",
+    "rights_status": "verified",
+    "usage": ["evaluation"]
+  },
+  "open-travel": {
+    "kind": "huggingface_dataset",
+    "revision": "6b7b07941db496c7a10f1e52c85832a6fbe38097",
+    "repo_id": "Alibaba-NLP/Open-Travel",
+    "license": "CC-BY-NC-4.0",
+    "rights_status": "verified_noncommercial",
+    "usage": ["evaluation"]
+  }
+}
